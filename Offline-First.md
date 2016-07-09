@@ -1,5 +1,3 @@
-# Offline First
-
 ## A few [Tar Heel Reader](http://tarheelreader.org) stats
 
 * About 50k books.
