@@ -1,11 +1,3 @@
-## A few [Tar Heel Reader](http://tarheelreader.org) stats
-
-* About 50k books.
-* Average length is 10 pages.
-* A typical book is 1 megabyte with pictures.
-* Used in 200 countries in 20 languages.
-* Users (mostly kids) read about 1.2 million books per year. 
-
 ## How should it work?
 
 ### Initial open
