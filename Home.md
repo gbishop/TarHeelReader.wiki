@@ -9,5 +9,3 @@ Tar Heel Reader is a collection of free, easy-to-read, and accessible books on a
 * A typical book is 1 megabyte with pictures.
 * Used in 200 countries in 20 languages.
 * Users (mostly kids) read about 1.2 million books per year. 
-
-[[Offline First|Offline]]
