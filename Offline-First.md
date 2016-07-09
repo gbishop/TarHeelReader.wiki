@@ -1,4 +1,4 @@
-## How should it work?
+## How should offline Tar Heel Reader work?
 
 ### Initial open
 
