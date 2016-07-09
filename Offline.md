@@ -10,7 +10,7 @@
 
 ### Initial open
 
-* First-time visitors and returning visitors without cached books should see the [landing page](http://tarheelreader.org) explaining the purpose of the site and access methods.
+* First-time visitors and returning visitors without cached books should see the [landing page](http://tarheelreader.org) <a href="http://tarheelread.org" target="_blank">landing page</a> explaining the purpose of the site and access methods.
 * Returning visitors with cached books should see the [Find](http://tarheelreader.org/find/) or [Favorites](http://tarheelreader.org/favorites/?voice=silent&pageColor=fff&textColor=000&fpage=1&favorites=156516,156511,155046) page with cached books shown. This will give us instant startup and a consistent experience online or off. **How should I signal that these are not the most current?**
     * Maybe a button appears offering to Refresh?
     * Maybe an icon appears to show you're only seeing local books?
